@@ -1,1 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KRAKEN LABS</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
+        body {
+            background: #080d18;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            padding: 25px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #101a2b;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #36a5ff;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        .hero {
+            min-height: 75vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .hero h1 {
+            font-size: 65px;
+            color: #36a5ff;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            color: #b8c5d8;
+            font-size: 19px;
+            max-width: 600px;
+            line-height: 1.6;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 15px 30px;
+            background: #1677e8;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 70px 8%;
+            text-align: center;
+        }
+
+        section h2 {
+            font-size: 35px;
+            margin-bottom: 35px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #142238;
+            padding: 30px;
+            border-radius: 15px;
+            border: 1px solid #263c5c;
+        }
+
+        .card h3 {
+            color: #36a5ff;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #b8c5d8;
+            line-height: 1.5;
+        }
+
+        footer {
+            padding: 25px;
+            text-align: center;
+            background: #101a2b;
+            color: #8495ad;
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 42px;
+            }
+
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">KRAKEN LABS</div>
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#modelos">IA</a>
+        <a href="#universo">Universo</a>
+    </nav>
+</header>
+
+<div class="hero" id="inicio">
+    <h1>KRAKEN LABS</h1>
+    <p>
+        Donde nacen las ideas, se desarrolla la tecnología
+        y comienza una nueva generación de inteligencia artificial.
+    </p>
+    <a href="#modelos" class="button">Explorar proyectos</a>
+</div>
+
+<section id="modelos">
+    <h2>Nuestras inteligencias artificiales</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>🐟 FischIA</h3>
+            <p>Nuestra inteligencia artificial de acceso gratuito.</p>
+        </div>
+
+        <div class="card">
+            <h3>🦈 SharkIA</h3>
+            <p>Una edición con capacidades mejoradas.</p>
+        </div>
+
+        <div class="card">
+            <h3>🐍 MedusaAI</h3>
+            <p>Una inteligencia artificial más avanzada.</p>
+        </div>
+
+        <div class="card">
+            <h3>🦑 KrakenAI</h3>
+            <p>Nuestro modelo estrella.</p>
+        </div>
+    </div>
+</section>
+
+<section id="universo">
+    <h2>🌌 Proyecto UNIVERSO</h2>
+    <p>Un nuevo proyecto de inteligencia artificial en desarrollo.</p>
+</section>
+
+<footer>
+    © 2026 KRAKEN LABS. Todos los derechos reservados.
+</footer>
+
+</body>
+</html>
